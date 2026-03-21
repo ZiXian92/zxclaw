@@ -1,0 +1,15 @@
+name: zxclaw
+services:
+  openclaw:
+    build:
+      context: ../../build/openclaw
+      dockerfile: Dockerfile
+    ports:
+      - "18789:18789"
+    environment:
+      - OPENCLAW_GATEWAY_TOKEN=
+      - OLLAMA_API_KEY=
+      - TELEGRAM_BOT_TOKEN=
+      - TELEGRAM_ALLOW_FROM_USER_ID=
+    volumes:
+      - ../common/openclaw.json:/home/openclaw/.openclaw/openclaw.json:ro
