@@ -165,7 +165,7 @@ zxclaw/
 │   │   └── openclaw.json
 │   └── local/
 │       ├── docker-compose.yml
-|       └── docker-compose-overrides.yml
+│       └── docker-compose-overrides.yml
 ├── scripts/
 └── README.md
 ```
