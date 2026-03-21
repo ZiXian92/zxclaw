@@ -4,7 +4,6 @@ services:
     build:
       context: ../../build/openclaw
       dockerfile: Dockerfile
-    command: ["/usr/bin/dbus-run-session", "--", "/usr/local/bin/openclaw", "gateway"]
     ports:
       - "18789:18789"
     environment:
