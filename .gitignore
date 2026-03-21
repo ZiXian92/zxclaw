@@ -1,0 +1,2 @@
+# Secret overrides — never commit real credentials
+deployments/local/docker-compose-overrides.yml
