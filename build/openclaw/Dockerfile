@@ -1,4 +1,4 @@
-FROM node:25-alpine
+FROM node:24-alpine
 
 RUN <<EOF
   apk update
@@ -7,16 +7,16 @@ RUN <<EOF
     curl \
     dbus \
     dbus-x11 \
-    linux-headers
+    linux-headers \
+    tzdata
   apk add --no-cache --virtual .build-deps \
     cmake \
     g++ \
     git \
     make \
-    musl-dev \
-    tzdata
+    musl-dev
   # Set timezone to Singapore
-  mv /usr/share/zoneinfo/Asia/Singapore /etc/localtime
+  cp /usr/share/zoneinfo/Asia/Singapore /etc/localtime
   echo "Asia/Singapore" > /etc/timezone
   # Set up dbus
   mkdir -p /run/dbus
